@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Vehicle.Client\\Vehicle.Client.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "FleetPulse.OrderService\\FleetPulse.OrderService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "FleetPulse.Client\\FleetPulse.Client.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

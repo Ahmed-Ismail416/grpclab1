@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FleetPulse.Client/FleetPulse.Client.csproj" />
+  <Project Path="FleetPulse.OrderService/FleetPulse.OrderService.csproj" />
+  <Project Path="Vehicle.Client/Vehicle.Client.csproj" Id="775d0bb0-a12b-47d6-8f82-5bf3e03f1a18" />
+  <Project Path="FleetPulse.OrderService.Tests/FleetPulse.OrderService.Tests.csproj" />
+</Solution>
